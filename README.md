@@ -1,1 +1,2 @@
-# heal2
+# phoenix-auto-heal
+auto healing
